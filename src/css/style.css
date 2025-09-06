@@ -1,0 +1,62 @@
+.container {
+    width: 400px;
+    height: auto;
+    margin: 300px auto auto;
+    padding: 50px;
+
+    border: 1px solid gray;
+    border-radius: 10px;
+
+    overflow: hidden;
+}
+
+.collapse-btn {
+    margin-bottom: 15px;
+    padding: 5px 10px;
+
+    color: white;
+    background-color: #0d6efd;
+
+    border-radius: 5px;
+    border: none;
+
+    cursor: pointer;
+}
+
+.collapse-btn:hover {
+    background-color: #0a58ca;
+}
+
+.collapse-btn:active {
+    background-color: #0d6efd;
+}
+
+.collapsed-container {
+    display: none;
+    box-sizing: border-box;
+    width: 100%;
+    height: 0;
+
+    border: none;
+
+    transition: height 0.3s ease;
+    overflow: hidden;
+}
+
+.collapsed-container.show {
+    display: block;
+}
+
+.collapsed-data {
+    box-sizing: border-box;
+    width: 100%;
+    height: auto;
+    padding: 10px;
+
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+
